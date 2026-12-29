@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Property Pitch Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Property Pitch Finder</h1>
+  <p>Filter while the buyer is on the call, then send a pitch that matches what they asked for.</p>
+</header>
+<main>
+  <form id="filters">
+    <label>Buyer's name <input id="buyer" autocomplete="off" placeholder="Optional"></label>
+    <label>Zone <select id="zone"></select></label>
+    <label>Home size <select id="bhk"></select></label>
+    <label>Type <select id="type"></select></label>
+    <label>Possession by <select id="year">
+      <option value="9999">Any time</option><option value="0">Ready now</option>
+      <option>2027</option><option>2028</option><option>2029</option><option>2030</option></select></label>
+    <label>Budget <output id="budget-out"></output><input id="budget" type="range" min="40" max="500" step="5" value="500"></label>
+    <button type="reset">Clear filters</button>
+  </form>
+  <section aria-label="Results">
+    <div class="bar"><h2 id="count" aria-live="polite"></h2><span id="compare-note" role="status"></span></div>
+    <div id="results"></div>
+    <div id="compare" hidden>
+      <div class="bar"><h2>Side by side</h2><button id="clear-compare">Clear</button></div>
+      <div class="scroll"><table id="compare-table"></table></div>
+    </div>
+  </section>
+</main>
+<footer>Sample data only. These projects, builders and prices are made up.</footer>
+<dialog id="pitch" aria-labelledby="pitch-title">
+  <div class="bar"><h2 id="pitch-title"></h2><button id="close">Close</button></div>
+  <label>Edit before sending <textarea id="pitch-text" rows="18"></textarea></label>
+  <div class="actions"><button class="primary" id="copy">Copy message</button><button id="whatsapp">Open in WhatsApp</button></div>
+</dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
