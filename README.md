@@ -2,6 +2,8 @@
 
 A small tool for real estate salespeople. Filter projects while the buyer is on the call, compare the best ones, and send a pitch that matches what they asked for.
 
+**Try it:** https://sharanrajsn21-cmyk.github.io/property-pitch-finder/
+
 ## Why I built it
 
 I worked as a sales intern in Bengaluru real estate. A salesperson has to find the right project and pitch it quickly, so this puts the filter, the comparison and the message on one screen.
